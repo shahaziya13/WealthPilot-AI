@@ -1,0 +1,45 @@
+
+approval_workflow:
+  enabled: true
+  default_expiry_hours: 24
+
+  roles:
+    advisor:
+      permissions:
+        - submit_proposal
+        - approve
+        - reject
+        - request_changes
+
+    compliance_officer:
+      permissions:
+        - reject
+        - override_approve
+
+    administrator:
+      permissions:
+        - submit_proposal
+        - view_audit_history
+
+  decisions:
+    require_reason_for:
+      - reject
+      - request_changes
+      - override_approve
+
+  audit:
+    format: jsonl
+    hash_algorithm: SHA-256
+    hash_linked: true
+
+  safety:
+    approval_required: true
+    expired_proposals_blocked: true
+    rejected_proposals_blocked: true
+    proposal_integrity_check: true
+    audit_integrity_check: true
+    automatic_trade_execution: false
+
+  storage:
+    type: in_memory_requests_and_local_jsonl_audit
+    production_ready: false
