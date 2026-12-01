@@ -1,0 +1,24 @@
+
+xai:
+  enabled: true
+
+  shap:
+    explainer: model_agnostic
+    output: model_prediction
+
+  lime:
+    mode: regression
+    num_samples: 5000
+    random_state: 42
+
+  counterfactual:
+    method: bounded_coordinate_search
+    steps: 41
+    require_explicit_bounds: true
+    require_human_review: true
+
+  safety:
+    explain_model_predictions_only: true
+    trade_execution_enabled: false
+    investment_recommendations_enabled: false
+    synthetic_data_must_be_labelled: true
