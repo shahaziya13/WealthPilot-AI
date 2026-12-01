@@ -1,0 +1,9 @@
+orchestration:
+  max_retries: 1
+  agent_timeout_seconds: 10
+  require_human_approval: true
+safety:
+  execution_enabled: false
+  risk_veto_enabled: true
+  compliance_veto_enabled: true
+  explanation_required: true
