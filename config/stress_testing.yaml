@@ -1,0 +1,8 @@
+# Illustrative stress shocks and internal review thresholds, not forecasts.
+review_loss_pct: 0.10
+critical_loss_pct: 0.20
+scenarios:
+  - GLOBAL_EQUITY_SELL_OFF
+  - INFLATION_RATE_SHOCK
+  - LIQUIDITY_CRUNCH
+  - CURRENCY_AND_GLOBAL_RISK
