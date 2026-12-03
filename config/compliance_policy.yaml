@@ -1,0 +1,12 @@
+# Illustrative internal controls only; not statutory limits or legal/tax advice.
+max_single_security_weight: 0.20
+max_trade_to_portfolio_value: 0.10
+require_risk_profile: true
+require_tax_review_status: true
+require_restricted_list_status: true
+require_human_approval: true
+allowed_trade_actions: [BUY, SELL, HOLD]
+restricted_security_ids: []
+blocked_security_ids: []
+require_positive_portfolio_value: true
+require_portfolio_id: true
