@@ -1,0 +1,11 @@
+initial_capital_inr: 1000000
+transaction_cost_bps: 15
+legacy_rebalance_every_n_days: 21
+ai_review_every_n_days: 21
+ai_trigger_band_multiplier: 0.75
+ai_review_band_multiplier: 0.50
+max_weight: 0.60
+risk_free_rate_annual: 0.035
+periods_per_year: 252
+sample_portfolios: 25
+random_seed: 42
